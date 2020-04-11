@@ -1,7 +1,5 @@
 Not sure whether it's necessary to add them as builtin extension
 
-
-
 - Leaderf
 
 ```vim
@@ -35,4 +33,11 @@ let g:Lf_Extensions.floaterm = {
 			\ 'accept': string(function('s:lf_floaterm_accept'))[10:-3],
             \ 'preview': string(function('s:lf_floaterm_preview'))[10:-3],
 		\ }
+```
+
+
+- fzf.vim
+
+```vim
+" todo
 ```
