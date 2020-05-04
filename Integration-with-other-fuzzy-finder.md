@@ -1,4 +1,6 @@
-Not sure whether it's necessary to add them as builtin extension
+Not sure whether it's necessary to add them as builtin extensions
+
+Add the code to `vimrc` to make those fuzzy finders works with floaterm.
 
 - Leaderf
 
